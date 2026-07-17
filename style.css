@@ -1,0 +1,65 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /*🌤️ weather background image */
+    background: url("https://static.vecteezy.com/system/resources/thumbnails/043/408/893/small/an-approaching-thunderstorm-in-a-flowering-rapeseed-field-photo.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+/* 🌫️ dark overlay for readability */
+body::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+}
+/* keep content above overlay */
+.container {
+    position: relative;
+    z-index: 1;
+    width: 340px;
+    padding: 25px;
+    border-radius: 25px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(18px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    text-align: center;
+    border: 1px solid rgba(255,255,255,0.2);
+}
+h1 {
+    color: white;
+    font-size: 24px;
+    margin-bottom: 18px;
+}
+input {
+    width: 92%;
+    padding: 12px;
+    border: none;
+    border-radius: 12px;
+    margin-bottom: 12px;
+}
+button {
+    width: 96%;
+    padding: 12px;
+    border: none;
+    border-radius: 12px;
+    background: #0072ff;
+    color: white;
+    cursor: pointer;
+}
+button:hover {
+    transform: scale(1.05);
+}
+#weather {
+    margin-top: 18px;
+    color: white;
+}
