@@ -30,7 +30,7 @@ weather-app/
 
 Live website:
 
-
+https://nowshin-weather-app.netlify.app/
 
 
 ## Author
