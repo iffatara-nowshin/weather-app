@@ -22,10 +22,14 @@ Users can search for a city and view its current temperature, weather condition,
 ## Project Structure
 
 weather-app/
-├── index.html
-├── style.css
-├── script.js
-└── README.md
+
+├──index.html
+
+├──style.css
+
+├──script.js
+
+└──README.md
 
 
 Live website:
